@@ -21059,6 +21059,66 @@
           }
         ]
       }
+    },
+    {
+      "issue": "2026352",
+      "year": 2026,
+      "date": "2026-12-18",
+      "n1": 31,
+      "n2": 2,
+      "n3": 23,
+      "n4": 12,
+      "n5": 44,
+      "n6": 17,
+      "special": 16,
+      "sourceUrl": "https://thjffv.ag0rkv-4pnok-ljvvrg.xyz:16633/kj/3/2026.html",
+      "rawAttributes": {
+        "pageIssue": "352",
+        "balls": [
+          {
+            "number": 31,
+            "zodiac": "鼠",
+            "element": "水",
+            "color": "蓝"
+          },
+          {
+            "number": 2,
+            "zodiac": "蛇",
+            "element": "火",
+            "color": "红"
+          },
+          {
+            "number": 23,
+            "zodiac": "猴",
+            "element": "水",
+            "color": "红"
+          },
+          {
+            "number": 12,
+            "zodiac": "羊",
+            "element": "金",
+            "color": "红"
+          },
+          {
+            "number": 44,
+            "zodiac": "猪",
+            "element": "水",
+            "color": "绿"
+          },
+          {
+            "number": 17,
+            "zodiac": "虎",
+            "element": "木",
+            "color": "绿"
+          },
+          {
+            "number": 16,
+            "zodiac": "兔",
+            "element": "木",
+            "color": "绿"
+          }
+        ]
+      }
     }
   ],
   "rules": [
@@ -33774,9 +33834,9 @@
   "meta": {
     "enabled": true,
     "source": "github",
-    "updatedAt": "2026-12-17T16:33:11.604Z",
-    "latestIssue": "2026351",
-    "recordCount": 351,
+    "updatedAt": "2026-12-18T13:51:28.437Z",
+    "latestIssue": "2026352",
+    "recordCount": 352,
     "message": "Static data refreshed without rolling back newer local draws"
   }
 }
